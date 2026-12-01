@@ -3,17 +3,61 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="static/style.css">
-    <script src="static/comments.js"></script>
-    <script src="static/displayname.js"></script>
+    
+    <link rel="stylesheet" href="static/css/index.css">
+    <script src="static/js/reviews.js"></script>
+    <script src="static/js/displayname.js"></script>
+    
     <title>Rate My Teacher</title>
 </head>
+
 <body>
     <h1 id="header">Rate My Teacher</h1>
     <p id="disclaimer">Disclaimer: Anything said on this site is the responsibility of the person who said it. I, the creator, hold no responsibility for your actions or words.</p>
-    <p id="name-display">Enter your display name: <input type="text" id="name-input"></p>
-    <button type="button" id="submit-button" onclick="saveDisplayName()">Submit</button>
-    <input type="text" id="comment-button" placeholder="Enter your comment">
-    <button type="button" id="comment-submit-button" onclick="saveComment()">Submit Comment</button>
+    
+    <div class="container">
+
+        <div class="review-text">
+            <div id="review-count"><span id="review">0</span> Reviews</div>
+            <div class="text"><p>Please be respectful! This is a PG site!</p></div>
+        </div>
+        
+        <div class="reviews">
+            <div class="reviewbox">
+                <div class="content">
+                    <h2>Review as: </h2>
+                    <input type="text" value="Anonymous" class="user">
+                    
+                    <div class="reviewInput">
+
+                        <div class="stars">
+                            <input type="radio" id="star1" name="star" value="1">
+                            <label for="star1" title="1">★</label>
+                            <input type="radio" id="star2" name="star" value="2">
+                            <label for="star2" title="2">★</label>
+                            <input type="radio" id="star3" name="star" value="3">
+                            <label for="star3" title="3">★</label>
+                            <input type="radio" id="star4" name="star" value="4">
+                            <label for="star4" title="4">★</label>
+                            <input type="radio" id="star5" name="star" value="5">
+                            <label for="star5" title="5">★</label>
+                        </div>
+
+                        <input type="text" placeholder="Enter review" class="usercomment">
+                        <div class="buttons">
+                            <button type="submit" disabled id="submit">Submit</button>
+                            <div class="notify">
+                                <input type="checkbox" class="notify-checkbox"><span>Notify Me</span>
+                            </div>
+                        </div>
+
+                    </div>
+                    <p>This site is protected by reCAPTCHA and the Google <a href="">Privacy Policy</a> and <a href="">Terms of Service</a> apply.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
 </body>
 </html>
